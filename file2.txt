@@ -1,3 +1,1 @@
-the feature is chaged
-
-feature change  
+the feature in transaction is also changed
