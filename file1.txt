@@ -1,1 +1,2 @@
 hello from git
+part 2 is added 
